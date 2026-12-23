@@ -1,10 +1,10 @@
 cff-version: 1.2.0
-title: "Pure Lean 4 Formal Resolution of HLTH-20047: Secondary Prevention After Gestational Diabetes Mellitus"
+title: "Lean 4 Mathematical Model Formalization for HLTH-20047: HLTH-20047: Formal Secondary-Prevention Theory for Gestational Diabetes Mellitus (Lean 4)"
 message: "If you use this Lean 4 formalization or verification suite, please cite it as below."
 type: software
 authors:
-  - alias: sntntHb
-    name: sntntHb
+  - family-names: "Takeyama"
+    given-names: "Keito"
 repository-code: "https://github.com/sntntHb/hlth-20047-gdm-secondary-prevention-lean4"
 doi: "10.5281/zenodo.25469145"
 license: MIT

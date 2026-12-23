@@ -1,0 +1,27 @@
+{
+  "title": "Lean 4 Mathematical Model Formalization for HLTH-20047: HLTH-20047: Formal Secondary-Prevention Theory for Gestational Diabetes Mellitus (Lean 4)",
+  "description": "<p>This repository provides a machine-checked Lean 4 mathematical model formalization motivated by <strong>HLTH-20047</strong> (Eyal Sheiner, <em>Gestational Diabetes Mellitus: Long-Term Consequences for the Mother and Child Grand Challenge: How to Move on Towards Secondary Prevention?</em>, <em>Frontiers in Clinical Diabetes and Healthcare</em>, 2020, DOI: 10.3389/fcdhc.2020.546256). It formalizes idealized mathematical structures related to <strong>HLTH-20047: Formal Secondary-Prevention Theory for Gestational Diabetes Mellitus (Lean 4)</strong>; it is a theoretical formalization and does not claim to resolve empirical, clinical, or policy open questions of the source literature.</p><p>Over an arbitrary ordered field <code>K</code>, 5 main theorems are proved: (1) <code>postpartum_screening_cascade_gain</code> (postpartum screening cascade gain) establishes <code>r2 · e · p0 − r1 · e · p0 = (r2 − r1) · e · p0 ∧ r1 · e · p0 &lt; r2 · e · p0</code>; (2) <code>dyadic_metabolic_averted_burden</code> (dyadic metabolic averted burden) establishes <code>C / M − C / ((1 + κ) · M) = (κ · C) / ((1 + κ) · M) ∧ C / ((1 + κ) · M) &lt; C / M</code>; (3) <code>nnt_exact_reduction_by_risk_stratum</code> (nnt exact reduction by risk stratum) establishes <code>1 / (p0 · rrr) − 1 / (pG · rrr) = (pG − p0) / (pG · p0 · rrr) ∧ 1 / (pG · rrr) &lt; 1 / (p0 · rrr)</code>; (4) <code>nnt_gdm_rational_witness</code> (nnt GDM rational witness) establishes <code>mkQ 1 1 / (mkQ 1 2 · mkQ 2 5) = mkQ 5 1 ∧ mkQ 1 1 / (mkQ 1 10 · mkQ 2 5) = mkQ 25 1</code>; (5) <code>gdm_screening_intervention_sos</code> (GDM screening intervention sos) establishes <code>gdmBurden a b xS xF − ((a + b) · (a + b)) / B = ((a · xF − b · xS) · (a · xF − b · xS)) / (B · xS · xF) ∧ ((a + b) · (a + b)) / B ≤ gdmBurden a b xS xF</code>.</p><p>All proofs are machine-checked in <code>GDMSecondaryPreventionResolution.lean</code> (1,203 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20047-gdm-secondary-prevention-lean4.</p>",
+  "upload_type": "software",
+  "license": "MIT",
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "public health",
+    "hlth",
+    "gdm",
+    "secondary",
+    "prevention"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3389/fcdhc.2020.546256",
+      "relation": "references",
+      "scheme": "doi"
+    }
+  ],
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ]
+}
